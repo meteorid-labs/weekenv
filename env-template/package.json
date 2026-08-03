@@ -5,7 +5,7 @@
   "main": "index.js",
   "dependencies": {
     "shelljs": "^0.8.5",
-    "inquirer": "^8.2.2",
+    "inquirer": "^8.2.7",
     "mem-fs": "^2.2.1",
     "mem-fs-editor": "^9.4.0",
     "yosay": "^2.0.2",
