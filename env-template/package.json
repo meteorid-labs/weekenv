@@ -4,12 +4,12 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "shelljs": "^0.8.5",
+    "shelljs": "^0.10.0",
     "inquirer": "^8.2.2",
     "mem-fs": "^2.2.1",
-    "mem-fs-editor": "^9.4.0",
+    "mem-fs-editor": "^12.0.6",
     "yosay": "^2.0.2",
-    "replace-in-file": "^6.3.2"
+    "replace-in-file": "^8.4.0"
   },
   "devDependencies": {},
   "scripts": {
